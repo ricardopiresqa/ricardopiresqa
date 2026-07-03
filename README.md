@@ -16,6 +16,8 @@ App de gerenciamento de biblioteca PSN, Xbox e Steam com:
 - estatísticas pessoais
 - organização de backlog gamer
 
+📱 [Android](https://play.google.com/store/apps/details?id=com.cataloggames.app)
+
 ---
 
 🔹 **AchaJogo** · https://achajogo.com.br  
@@ -37,7 +39,7 @@ App de confissão anônima espiritual com sátira:
 - ranking dos condenados
 - sermões gerados por IA
 
-📱 App (Em breve)
+📱 [Android](https://play.google.com/store/apps/details?id=com.confesso.app)
 
 ---
 
@@ -47,7 +49,7 @@ Plataforma de streaming que agrega Twitch, YouTube e Kick:
 - notificações de live
 - página de links e apoiadores
 
-📱 App (Em breve)
+📱 [Android](https://play.google.com/store/apps/details?id=com.streamcore.app)
 
 ---
 
