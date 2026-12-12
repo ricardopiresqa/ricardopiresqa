@@ -1,108 +1,66 @@
-## 🧪 Ricardo Pires
+# Ricardo Carvalho Pires
 
-Engenheiro de QA que constrói sistemas.
-Qualidade não é etapa, é o produto.
+**Engenheiro de IA Aplicada** · Agentes, LLMs, RAG e MCP · QA Sênior (CTFL)  
+📍 Salvador, BA · 🌐 [ricardopiresqa.com.br](https://ricardopiresqa.com.br) · 📩 ricardopires.qa@gmail.com
 
-🔹 QA Sênior · CTFL (ISTQB) · Pós em Testes de Software
-
----
-
-## 🚀 Produtos Principais (em produção)
-
-🔹 **CataloGGames** · https://cataloggames.com.br  
-App de gerenciamento de biblioteca PSN, Xbox e Steam com:
-- troféus
-- histórico de jogos
-- estatísticas pessoais
-- organização de backlog gamer
-
-📱 [Android](https://play.google.com/store/apps/details?id=com.cataloggames.app)
+Construo sistemas com agentes de IA e os coloco em produção com governança, guardrails e avaliação.
+Venho de QA sênior: trato qualidade e confiabilidade como parte da engenharia, não como etapa final.
 
 ---
 
-🔹 **AchaJogo** · https://achajogo.com.br  
-Portal de conteúdo gamer:
+## 🧠 Thoth · [thothdev.ia.br](https://thothdev.ia.br)
 
-- notícias e atualizações da comunidade gamer
-- blog editorial focado em cultura e indústria de jogos
-- sistema de monetização integrado
-- espaço para comunidade e engajamento
+Plataforma multiempresa de governança para agentes de IA que programam, em produção, em código privado:
+memória do projeto, MCP, guardrails, aprovação humana e evidência para cada entrega.
 
-> Um hub de conteúdo e economia para criadores e gamers.
+- Orquestração reduziu as chamadas de modelo em ~77% (de 276 para 84 fases em 20 pedidos reais)
+- Auditoria de tokens: ~27% menos custo por sessão
+- Vazão do servidor de ~55 para até 204 chamadas/s
+- Mais de 7.000 testes automatizados
 
----
-
-🔹 **Confesso** · https://confesso.app.br  
-App de confissão anônima espiritual com sátira:
-- confesse seus pecados
-- acumule peso na alma
-- ranking dos condenados
-- sermões gerados por IA
-
-📱 [Android](https://play.google.com/store/apps/details?id=com.confesso.app)
+O [Cérebro](https://github.com/ricardopiresqa/cerebro), mais abaixo, é a primeira versão do Thoth.
 
 ---
 
-🔹 **StreamCore** · https://streamcore.app.br  
-Plataforma de streaming que agrega Twitch, YouTube e Kick:
-- rankings de streamers
-- notificações de live
-- página de links e apoiadores
+## 🚀 Produtos
 
-📱 [Android](https://play.google.com/store/apps/details?id=com.streamcore.app)
+🔹 **[Pink](https://pink.thothdev.ia.br)** · agente de código open source para o terminal  
+Fork do [Pi](https://github.com/earendil-works/pi) (MIT). Mostra plano, arquivos alterados e contexto na tela, roda várias sessões lado a lado,
+tem `/undo` real e passa a sessão para Claude Code, Codex, opencode e outros com o login de cada um.  
+`npm install -g @thothdev/pink` · [código](https://github.com/ricardopiresqa/pink)
 
----
+🔹 **[Confesso](https://confesso.app.br)** · app de confissão anônima com sátira  
+LLM com gateway próprio e moderação automática.
 
-## 🧠 Sistemas Autônomos (open source / pesquisa)
+🔹 **[NoPix](https://nopix.app.br)** · doações via Pix para streamers
 
----
+### Também no ar
 
-🔹 **[Pink](https://github.com/ricardopiresqa/pink)**  
-Loop autônomo de execução com contexto e agentes:
-- orquestração de tarefas
-- execução baseada em estado
-- arquitetura modular de agentes
-- RAG aplicado ao fluxo de dev
+- **[StreamCore](https://streamcore.app.br)**: plataforma que agrega Twitch, YouTube e Kick · 📱 [Android](https://play.google.com/store/apps/details?id=com.streamcore.app)
+- **[CataloGGames](https://cataloggames.com.br)**: biblioteca PSN, Xbox e Steam, com troféus e estatísticas · 📱 [Android](https://play.google.com/store/apps/details?id=com.cataloggames.app)
+- **[AchaJogo](https://achajogo.com.br)**: portal de notícias e blog gamer
+- **Sekhmet**: pentest guiado por IA (em desenvolvimento)
 
 ---
 
-🔹 **[Cérebro](https://github.com/ricardopiresqa/cerebro)**  
-Motor cognitivo pessoal:
-- RAG com ChromaDB
-- integração com Obsidian vault
-- memória de longo prazo para agentes
-- base de contexto contínuo
+## 🔓 Open source
+
+| Projeto | O que é |
+|---|---|
+| [**pink**](https://github.com/ricardopiresqa/pink) | Agente de código para o terminal (MIT), publicado no npm como `@thothdev/pink` |
+| [**opencode-delegate**](https://github.com/ricardopiresqa/opencode-delegate) | Delega trabalho simples do Claude Code a modelos gratuitos via opencode, para economizar tokens |
+| [**opencline**](https://github.com/ricardopiresqa/opencline) | Provider da comunidade que leva os modelos gratuitos do Cline para o OpenCode |
+| [**cerebro**](https://github.com/ricardopiresqa/cerebro) | Origem do Thoth: vault Obsidian com RAG (ChromaDB + BM25) e MCP, memória de longo prazo para agentes |
 
 ---
 
-## 🧪 Código Aberto & Experimentos
+## 🛠️ Stack
 
-- automações de QA
-- spikes de IA aplicada
-- ferramentas internas de engenharia
-- protótipos de agentes
-
----
-
-## 🛠️ Stack principal
-
-`TypeScript` · `Next.js 15` · `React 19` · `Tailwind`  
-`Supabase` · `Prisma` · `Node.js` · `FastAPI` · `Python`  
-`Playwright` · `Cypress` · `Appium` · `WebdriverIO`  
-`Vitest` · `ChromaDB` · `MCP` · `RAG Systems`
-
----
-
-## 🧠 Filosofia
-
-- Qualidade é o produto
-- Sistemas > Funcionalidades
-- Automação > Esforço manual
-- QA não é teste, é engenharia de confiabilidade
-- Agentes são trabalhadores de primeira classe em sistemas de software
+`Python` · `TypeScript` · `FastAPI` · `Next.js` · `React` · `PostgreSQL`  
+`ChromaDB` · `MCP` · `RAG` · `Playwright` · `Cypress` · `Docker`
 
 ---
 
 ## 📫 Contato
 
-📩 ricardopires.qa@gmail.com
+📩 ricardopires.qa@gmail.com · 🌐 [ricardopiresqa.com.br](https://ricardopiresqa.com.br)
